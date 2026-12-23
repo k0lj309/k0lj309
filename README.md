@@ -9,5 +9,3 @@
 </p>
 
 <img src="assets/swarm.svg" width="100%" alt="Boss fight: thousands of tiny AI agents swarm a pixel monster called LEGACY CODE through two phases. Then phase 3 of 47 begins." />
-
-<sub>[localhorst.pro](https://localhorst.pro)</sub>
